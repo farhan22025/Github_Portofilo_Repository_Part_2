@@ -224,15 +224,11 @@ export default function Home() {
               className="order-1 lg:order-2 flex justify-center"
             >
               <div className="relative float-gentle">
-                <div className="absolute -inset-6 rounded-3xl bg-gradient-to-br from-primary/15 via-secondary/10 to-primary/5 blur-3xl" style={{ animation: 'float-gentle 8s ease-in-out infinite reverse' }} />
-                <div className="relative w-64 h-72 sm:w-72 sm:h-80 lg:w-80 lg:h-[22rem] rounded-3xl overflow-hidden border-2 border-primary/15 rotate-3 hover:rotate-0 transition-all duration-1000 ease-out bg-gradient-to-br from-primary/10 via-secondary/5 to-background shadow-xl shadow-primary/5 hover:shadow-2xl hover:shadow-primary/10">
-                  <img
-                    src={`${BASE_URL}/farhan-profile.jpg`}
-                    alt="Farhan Alam"
-                    className="w-full h-full object-cover object-[50%_18%] p-2 sm:p-3"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-background/30 via-transparent to-transparent" />
-                </div>
+                <img
+                  src={`${BASE_URL}/farhan-profile-cutout.png`}
+                  alt="Farhan Alam"
+                  className="block w-64 sm:w-72 lg:w-[22rem] h-auto object-contain drop-shadow-[0_20px_28px_rgba(8,15,28,0.18)]"
+                />
               </div>
             </motion.div>
           </div>
@@ -265,11 +261,11 @@ export default function Home() {
               viewport={{ once: true, margin: "-50px" }}
               transition={{ duration: 1, ease: [0.22, 1, 0.36, 1] }}
             >
-              <div className="neo-card p-3 rounded-2xl">
+              <div className="flex justify-center md:justify-start">
                 <img
-                  src={`${BASE_URL}/farhan-profile.jpg`}
-                  alt="Farhan"
-                  className="w-full aspect-square object-cover object-[50%_18%] rounded-xl border border-border/60 bg-muted/20"
+                  src={`${BASE_URL}/farhan-profile-cutout.png`}
+                  alt="Farhan Alam"
+                  className="block w-full max-w-[280px] h-auto object-contain drop-shadow-[0_18px_24px_rgba(8,15,28,0.16)]"
                 />
               </div>
               <div className="grid grid-cols-1 gap-3 mt-4">
