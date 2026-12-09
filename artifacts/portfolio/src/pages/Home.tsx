@@ -225,9 +225,13 @@ export default function Home() {
             >
               <div className="relative float-gentle">
                 <img
-                  src={`${BASE_URL}/farhan-profile-cutout.png`}
+                  src={`${BASE_URL}/farhan-profile.jpg`}
                   alt="Farhan Alam"
-                  className="block w-64 sm:w-72 lg:w-[22rem] h-auto object-contain drop-shadow-[0_20px_28px_rgba(8,15,28,0.18)]"
+                  className="block w-64 sm:w-72 lg:w-[22rem] h-auto object-contain"
+                  style={{
+                    maskImage: "radial-gradient(ellipse 140% 140% at 50% 50%, black 82%, transparent 100%)",
+                    WebkitMaskImage: "radial-gradient(ellipse 140% 140% at 50% 50%, black 82%, transparent 100%)",
+                  }}
                 />
               </div>
             </motion.div>
@@ -263,9 +267,13 @@ export default function Home() {
             >
               <div className="flex justify-center md:justify-start">
                 <img
-                  src={`${BASE_URL}/farhan-profile-cutout.png`}
+                  src={`${BASE_URL}/farhan-profile.jpg`}
                   alt="Farhan Alam"
-                  className="block w-full max-w-[280px] h-auto object-contain drop-shadow-[0_18px_24px_rgba(8,15,28,0.16)]"
+                  className="block w-full max-w-[280px] h-auto object-contain"
+                  style={{
+                    maskImage: "radial-gradient(ellipse 140% 140% at 50% 50%, black 82%, transparent 100%)",
+                    WebkitMaskImage: "radial-gradient(ellipse 140% 140% at 50% 50%, black 82%, transparent 100%)",
+                  }}
                 />
               </div>
               <div className="grid grid-cols-1 gap-3 mt-4">
