@@ -54,76 +54,85 @@ const cardReveal = {
 
 const skillsData = [
   {
-    category: "Programming Languages",
-    icon: <Code className="w-5 h-5" />,
-    color: "from-slate-700 to-slate-900",
-    skills: ["Python", "Java", "C", "R", "PHP"],
-  },
-  {
-    category: "Databases & Data Tools",
+    category: "Data & Analysis",
     icon: <Database className="w-5 h-5" />,
     color: "from-teal-600 to-cyan-700",
-    skills: ["Advanced Excel", "MySQL", "Google Sheets"],
+    skills: ["SQL", "MySQL", "PostgreSQL", "Advanced Excel", "Google Sheets", "Data Cleaning", "Data Preprocessing", "Visualisation", "ERD/DFD Modelling", "Requirements Gathering"],
   },
   {
-    category: "Software & Platforms",
-    icon: <Briefcase className="w-5 h-5" />,
+    category: "Programming",
+    icon: <Code className="w-5 h-5" />,
+    color: "from-slate-700 to-slate-900",
+    skills: ["Python", "R", "Google Apps Script", "Java", "C", "PHP", "JavaScript", "TypeScript"],
+  },
+  {
+    category: "Machine Learning & AI",
+    icon: <FlaskConical className="w-5 h-5" />,
     color: "from-blue-800 to-indigo-900",
-    skills: ["Microsoft Office", "Google Workspace", "Linux", "macOS"],
+    skills: ["Image & Text Classification", "Transfer Learning", "EfficientNetV2", "DistilRoBERTa", "Grad-CAM", "F1 Evaluation", "FastAPI", "Claude API"],
   },
   {
-    category: "Design & QA",
+    category: "Engineering, QA & Tools",
     icon: <Sparkles className="w-5 h-5" />,
     color: "from-purple-500 to-violet-600",
-    skills: ["Canva", "SQA Testing", "Adobe Photoshop", "Adobe Illustrator"],
+    skills: ["Docker Compose", "MinIO", "pytest", "MERN", "Next.js", "Prisma", "SQA Testing", "Git & GitHub", "Microsoft Office", "Photoshop", "Illustrator", "Canva"],
   }
 ];
 
 const projects = [
   {
-    title: "Deepfake Image Detection",
+    title: "Data Acquisition & Dataset Pipeline",
+    year: "2026 – Ongoing",
+    type: "Ongoing",
+    desc: "Building an auditable data pipeline that preserves raw payloads in object storage and tracks provenance in PostgreSQL. Implements SHA-256 hashes, fetch history, failed attempts, and exact, normalised and MinHash/LSH near-duplicate checks.",
+    tags: ["Python", "PostgreSQL", "MinIO", "Docker Compose", "pytest", "Provenance"],
+    accent: "from-teal-600 to-cyan-700",
+    github: "https://github.com/farhan22025?tab=repositories",
+  },
+  {
+    title: "Care Guide AI",
+    year: "2026",
+    type: "AI Engineering",
+    desc: "Developed an AI-powered document intelligence system for invoice processing, validation and search with FastAPI, PostgreSQL/pgvector and a React interface.",
+    tags: ["Python", "FastAPI", "PostgreSQL", "pgvector", "React", "Docker"],
+    accent: "from-slate-700 to-blue-900",
+    github: "https://github.com/farhan22025/Care_Guide_AI_Engineer_Task",
+  },
+  {
+    title: "IP3 1-Click Multiposter",
+    year: "2026",
+    type: "Automation",
+    desc: "Built a Python automation platform for practical product workflows, including multi-channel posting, content processing and operational tooling.",
+    tags: ["Python", "Automation", "JavaScript", "HTML", "CSS"],
+    accent: "from-purple-500 to-violet-600",
+    github: "https://github.com/farhan22025/IP3_1ClickMultiposter",
+  },
+  {
+    title: "Explainable Multimodal Deepfake Detection",
     year: "2025 – 2026",
     type: "Research / Thesis",
-    desc: "Developing a lightweight offline machine learning model for detecting manipulated images in low-resource environments. Applies image processing and classification techniques for efficient detection.",
-    tags: ["ML", "Python", "Image Processing", "AI Security"],
-    accent: "from-slate-700 to-blue-900",
-    github: "https://github.com/farhan22025/farhan22025.github.io/tree/main/Portfolio-Projects/Projects/Academic/Final-Year-Project/Deepfake-Detection",
-  },
-  {
-    title: "Smart Waste Management System",
-    year: "2025 – 2026",
-    type: "Capstone",
-    desc: "Designed relational database schema and data flow diagrams. Prepared software requirements documents to support scalable system architecture.",
-    tags: ["System Design", "SRS", "UML", "ERD", "Database"],
-    accent: "from-teal-600 to-cyan-700",
-    github: "https://github.com/farhan22025/farhan22025.github.io/tree/main/Portfolio-Projects/Projects/Academic/Course-Projects/Smart-Waste-Management-System",
-  },
-  {
-    title: "Coffee Shop Management System",
-    year: "2024",
-    type: "Academic",
-    desc: "Developed a point-of-sale workflow for capturing orders, daily sales, inventory movement, and revenue records using Java OOP principles.",
-    tags: ["Java", "OOP", "POS System"],
-    accent: "from-purple-500 to-violet-600",
-    github: "https://github.com/farhan22025/farhan22025.github.io/tree/main/Portfolio-Projects/Projects/Academic/Course-Projects/Coffee-Shop-Management-System",
-  },
-  {
-    title: "Banking Management System",
-    year: "2023",
-    type: "Academic",
-    desc: "Built a file-based data persistence system for storing and retrieving client financial records with input validation.",
-    tags: ["C Programming", "File Handling", "Data Persistence"],
+    desc: "Combined EfficientNetV2-S and DistilRoBERTa for explainable image and text deepfake detection, with Grad-CAM and a FastAPI backend. Achieved 0.912 image-model F1 score.",
+    tags: ["EfficientNetV2", "DistilRoBERTa", "Grad-CAM", "FastAPI", "AI Security"],
     accent: "from-blue-800 to-indigo-900",
-    github: "https://github.com/farhan22025/farhan22025.github.io/tree/main/Portfolio-Projects/Projects/Academic/Course-Projects/Banking-Management-System",
+    github: "https://github.com/farhan22025",
+  },
+  {
+    title: "AI-SHARE",
+    year: "2026",
+    type: "AI Platform",
+    desc: "A Python and web-based AI sharing platform repository representing current applied engineering and experimentation work.",
+    tags: ["Python", "HTML", "AI", "Web Platform"],
+    accent: "from-purple-500 to-violet-600",
+    github: "https://github.com/farhan22025/AI-SHARE",
   }
 ];
 
 export default function Home() {
   const BASE_URL = import.meta.env.BASE_URL.replace(/\/$/, "");
   const titles = [
-    "Aspiring Data Engineer",
-    "Software Engineering Student",
-    "ML Enthusiast",
+    "AI-Driven Software Engineer",
+    "Data & Machine Learning Engineer",
+    "Software Engineer",
     "Data Science Researcher"
   ];
   const typedTitle = useTypingEffect(titles, 80, 40, 2000);
@@ -180,7 +189,7 @@ export default function Home() {
               </motion.div>
 
               <motion.p variants={fadeUp} custom={0.3} className="text-lg text-muted-foreground max-w-lg mb-8 leading-relaxed">
-                Turning data into insights, and code into solutions. Software Engineering student at DIU, researching deepfake detection.
+                Turning real-world data and AI research into practical software. Software Engineering graduate with experience in data pipelines, machine learning, application testing and product development.
               </motion.p>
 
               <motion.div variants={fadeUp} custom={0.4} className="flex flex-wrap gap-3">
@@ -203,11 +212,11 @@ export default function Home() {
                 <a href="https://github.com/farhan22025" target="_blank" rel="noreferrer" className="w-10 h-10 flex items-center justify-center rounded-full border border-border text-muted-foreground hover:text-primary hover:border-primary/50 hover:bg-primary/5 transition-all duration-300">
                   <Github className="w-5 h-5" />
                 </a>
-                <a href="https://farhan22025.github.io" target="_blank" rel="noreferrer" className="w-10 h-10 flex items-center justify-center rounded-full border border-border text-muted-foreground hover:text-primary hover:border-primary/50 hover:bg-primary/5 transition-all duration-300">
-                  <ExternalLink className="w-5 h-5" />
-                </a>
-                <a href="#" className="w-10 h-10 flex items-center justify-center rounded-full border border-border text-muted-foreground hover:text-primary hover:border-primary/50 hover:bg-primary/5 transition-all duration-300">
+                <a href="https://www.linkedin.com/in/farhan-alam-9b8654406/" target="_blank" rel="noreferrer" className="w-10 h-10 flex items-center justify-center rounded-full border border-border text-muted-foreground hover:text-primary hover:border-primary/50 hover:bg-primary/5 transition-all duration-300" aria-label="LinkedIn">
                   <Linkedin className="w-5 h-5" />
+                </a>
+                <a href={`${BASE_URL}/Farhan_Alam_CV.pdf`} target="_blank" rel="noreferrer" className="w-10 h-10 flex items-center justify-center rounded-full border border-border text-muted-foreground hover:text-primary hover:border-primary/50 hover:bg-primary/5 transition-all duration-300" aria-label="Download CV">
+                  <ArrowRight className="w-5 h-5" />
                 </a>
               </motion.div>
             </motion.div>
@@ -222,7 +231,7 @@ export default function Home() {
                 <div className="absolute -inset-6 rounded-3xl bg-gradient-to-br from-primary/15 via-secondary/10 to-primary/5 blur-3xl" style={{ animation: 'float-gentle 8s ease-in-out infinite reverse' }} />
                 <div className="relative w-64 h-72 sm:w-72 sm:h-80 lg:w-80 lg:h-[22rem] rounded-3xl overflow-hidden border-2 border-primary/15 rotate-3 hover:rotate-0 transition-all duration-1000 ease-out bg-gradient-to-br from-primary/10 via-secondary/5 to-background shadow-xl shadow-primary/5 hover:shadow-2xl hover:shadow-primary/10">
                   <img
-                    src={`${BASE_URL}/farhan-profile.png`}
+                    src={`${BASE_URL}/farhan-profile.jpg`}
                     alt="Farhan Alam"
                     className="w-full h-full object-cover object-top"
                   />
@@ -262,7 +271,7 @@ export default function Home() {
             >
               <div className="neo-card p-3 rounded-2xl">
                 <img
-                  src={`${BASE_URL}/farhan-profile.png`}
+                  src={`${BASE_URL}/farhan-profile.jpg`}
                   alt="Farhan"
                   className="w-full aspect-square object-cover rounded-xl"
                 />
@@ -282,13 +291,13 @@ export default function Home() {
               transition={{ duration: 1, delay: 0.2, ease: [0.22, 1, 0.36, 1] }}
             >
               <h3 className="text-3xl font-display font-bold mb-6 tracking-tight">
-                Aspiring <span className="text-gradient-primary">Data Engineer</span> based in Dhaka
+                AI-Driven <span className="text-gradient-primary">Software Engineer</span> based in Dhaka
               </h3>
               <p className="text-muted-foreground text-lg leading-relaxed mb-5">
-                I am a Software Engineering student at Daffodil International University with a strong academic interest in Data Science, Machine Learning, and data-driven problem solving. Experienced in academic projects involving database design, system analysis, Java and C development, and currently building a lightweight deepfake image detection system for research-oriented work.
+                I am a Software Engineering graduate (Data Science major) from Daffodil International University with practical experience across data collection, dataset design, machine-learning development and application testing. My work combines real-world software engineering with research-led AI, from explainable deepfake detection to auditable data acquisition pipelines.
               </p>
               <p className="text-muted-foreground text-lg leading-relaxed mb-8">
-                Seeking academic, internship, or entry-level opportunities in data science and applied machine learning.
+                Seeking opportunities in data engineering, machine learning, applied AI and software engineering.
               </p>
 
               <div>
@@ -349,7 +358,7 @@ export default function Home() {
       {/* ═══════════ PROJECTS ═══════════ */}
       <section id="projects" className="py-28 px-4 sm:px-6 relative z-10">
         <div className="max-w-6xl mx-auto">
-          <SectionHeader title="Academic Projects" subtitle="Showcasing my journey through code and research" label="Portfolio" />
+          <SectionHeader title="Selected Projects" subtitle="Current builds, ongoing research and practical software work" label="Portfolio" />
 
           <div className="space-y-6">
             {projects.map((project, idx) => (
@@ -416,9 +425,15 @@ export default function Home() {
               <div className="space-y-5">
                 {[
                   {
-                    title: "DIU Data Science Club Research Lab",
-                    time: "2022 – Present",
-                    desc: "Learning SQL, Python for Data Analysis, Big Data, deepfake detection research, and machine learning projects.",
+                    title: "AI & Product Development Intern",
+                    time: "IP3 Consulting Limited | Jun – Sep 2026",
+                    desc: "Completed a four-month, research-driven software engineering internship as an AI-driven software engineer. Built Google Apps Script pipelines for UN procurement opportunity collection and consolidated records in Google Sheets. Designed the IP3_GFB_V1 12-category restaurant dataset with structured place-card schemas and sorting rules, supported application testing and technical documentation, improved timezone, duplicate detection and document retrieval logic, and delivered a technical handover.",
+                    icon: <Briefcase className="w-4 h-4" />,
+                  },
+                  {
+                    title: "DIU Data Science Club",
+                    time: "Member | 2022 – 2026",
+                    desc: "Applied SQL, Python, data analysis and machine-learning concepts through club research, technical events and collaborative projects.",
                     icon: <FlaskConical className="w-4 h-4" />,
                   },
                   {
@@ -466,8 +481,8 @@ export default function Home() {
                     degree: "B.Sc. Software Engineering",
                     school: "Daffodil International University",
                     time: "2022 – 2026",
-                    score: "CGPA: 3.06 / 4.00",
-                    desc: "Focus: Software Engineering, System Design, Databases, Data Science. Ongoing thesis: Deepfake Image Detection.",
+                    score: "CGPA: 3.09 / 4.00",
+                    desc: "Data Science major. Thesis: explainable multimodal deepfake image and AI-generated text detection.",
                   },
                   {
                     degree: "Cambridge A Levels",
@@ -583,36 +598,36 @@ export default function Home() {
                 ctaColor: "",
               },
               {
-                href: "https://api.whatsapp.com/send/?phone=8801610772313&text=Hi+Farhan%2C+I+visited+your+portfolio+and+wanted+to+connect.&type=phone_number&app_absent=0",
+                href: "https://wa.me/8801410772313?text=Hi%20Farhan%2C%20I%20visited%20your%20portfolio%20and%20wanted%20to%20connect.",
                 target: "_blank",
                 hoverBorder: "hover:border-green-500/30",
                 iconBg: "bg-green-500/10 text-green-600 group-hover:bg-green-500 group-hover:text-white",
                 icon: <Phone className="w-5 h-5" />,
                 title: "WhatsApp",
-                lines: ["+880 1610 772313"],
+                lines: ["01410772313"],
                 cta: "Tap to chat on WhatsApp",
                 ctaColor: "text-green-600",
               },
               {
-                href: "https://www.google.com/maps/place/Q97R%2BGMR+Dhaka",
-                target: "_blank",
-                hoverBorder: "hover:border-secondary/30",
-                iconBg: "bg-secondary/10 text-secondary group-hover:bg-secondary group-hover:text-secondary-foreground",
-                icon: <MapPin className="w-5 h-5" />,
-                title: "Location",
-                lines: ["171/1, Tejkunipara, Tejgaon", "Dhaka-1215, Bangladesh"],
-                cta: "View on Google Maps",
-                ctaColor: "text-secondary",
+                href: "tel:+8801610772313",
+                target: undefined as string | undefined,
+                hoverBorder: "hover:border-primary/30",
+                iconBg: "bg-primary/10 text-primary group-hover:bg-primary group-hover:text-primary-foreground",
+                icon: <Phone className="w-5 h-5" />,
+                title: "Phone",
+                lines: ["+880 1610 772313"],
+                cta: "Call directly",
+                ctaColor: "text-primary",
               },
               {
-                href: "https://github.com/farhan22025",
+                href: "https://www.linkedin.com/in/farhan-alam-9b8654406/",
                 target: "_blank",
                 hoverBorder: "hover:border-primary/30",
                 iconBg: "bg-primary/10 text-primary group-hover:bg-primary group-hover:text-primary-foreground",
-                icon: <Github className="w-5 h-5" />,
-                title: "GitHub",
-                lines: ["farhan22025"],
-                cta: "View profile",
+                icon: <Linkedin className="w-5 h-5" />,
+                title: "LinkedIn",
+                lines: ["farhan-alam-9b8654406"],
+                cta: "View LinkedIn profile",
                 ctaColor: "text-primary",
               },
             ].map((card, idx) => (
@@ -655,10 +670,7 @@ export default function Home() {
             <a href="https://github.com/farhan22025" target="_blank" rel="noreferrer" className="text-muted-foreground hover:text-primary transition-colors">
               <Github className="w-4 h-4" />
             </a>
-            <a href="https://farhan22025.github.io" target="_blank" rel="noreferrer" className="text-muted-foreground hover:text-primary transition-colors">
-              <ExternalLink className="w-4 h-4" />
-            </a>
-            <a href="#" className="text-muted-foreground hover:text-primary transition-colors">
+            <a href="https://www.linkedin.com/in/farhan-alam-9b8654406/" target="_blank" rel="noreferrer" className="text-muted-foreground hover:text-primary transition-colors">
               <Linkedin className="w-4 h-4" />
             </a>
           </div>
