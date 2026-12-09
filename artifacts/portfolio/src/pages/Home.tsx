@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { ArrowRight, Github, Linkedin, Mail, MapPin, Phone, ExternalLink, Code, Database, Briefcase, Sparkles, GraduationCap, FlaskConical, Users, ChevronDown } from "lucide-react";
+import { ArrowRight, Github, Linkedin, Mail, MapPin, Phone, ExternalLink, Code, Database, Briefcase, Sparkles, GraduationCap, FlaskConical, Users, ChevronDown, Download } from "lucide-react";
 import { useTypingEffect } from "@/hooks/use-typing-effect";
 import { SectionHeader } from "@/components/SectionHeader";
 import { useEffect, useState } from "react";
@@ -101,11 +101,11 @@ const projects = [
   {
     title: "IP3 1-Click Multiposter",
     year: "2026",
-    type: "Automation",
-    desc: "Built a Python automation platform for practical product workflows, including multi-channel posting, content processing and operational tooling.",
+    type: "Confidential Internship Work",
+    desc: "Contributed to a private, company-owned Python automation platform for operational workflows and content processing during my internship. The source repository and implementation details are not public.",
     tags: ["Python", "Automation", "JavaScript", "HTML", "CSS"],
     accent: "from-purple-500 to-violet-600",
-    github: "https://github.com/farhan22025/IP3_1ClickMultiposter",
+    github: null,
   },
   {
     title: "Explainable Multimodal Deepfake Detection",
@@ -115,15 +115,6 @@ const projects = [
     tags: ["EfficientNetV2", "DistilRoBERTa", "Grad-CAM", "FastAPI", "AI Security"],
     accent: "from-blue-800 to-indigo-900",
     github: "https://github.com/farhan22025",
-  },
-  {
-    title: "AI-SHARE",
-    year: "2026",
-    type: "AI Platform",
-    desc: "A Python and web-based AI sharing platform repository representing current applied engineering and experimentation work.",
-    tags: ["Python", "HTML", "AI", "Web Platform"],
-    accent: "from-purple-500 to-violet-600",
-    github: "https://github.com/farhan22025/AI-SHARE",
   }
 ];
 
@@ -206,6 +197,14 @@ export default function Home() {
                 >
                   Contact Me
                 </button>
+                <a
+                  href={`${BASE_URL}/Farhan_Alam_CV.pdf`}
+                  download
+                  className="px-7 py-3 bg-muted/50 border border-border text-foreground font-semibold rounded-full hover:bg-muted hover:border-primary/30 transition-all duration-300 text-sm flex items-center gap-2"
+                >
+                  Download CV
+                  <Download className="w-4 h-4" />
+                </a>
               </motion.div>
 
               <motion.div variants={fadeUp} custom={0.5} className="flex gap-3 mt-10">
@@ -214,9 +213,6 @@ export default function Home() {
                 </a>
                 <a href="https://www.linkedin.com/in/farhan-alam-9b8654406/" target="_blank" rel="noreferrer" className="w-10 h-10 flex items-center justify-center rounded-full border border-border text-muted-foreground hover:text-primary hover:border-primary/50 hover:bg-primary/5 transition-all duration-300" aria-label="LinkedIn">
                   <Linkedin className="w-5 h-5" />
-                </a>
-                <a href={`${BASE_URL}/Farhan_Alam_CV.pdf`} target="_blank" rel="noreferrer" className="w-10 h-10 flex items-center justify-center rounded-full border border-border text-muted-foreground hover:text-primary hover:border-primary/50 hover:bg-primary/5 transition-all duration-300" aria-label="Download CV">
-                  <ArrowRight className="w-5 h-5" />
                 </a>
               </motion.div>
             </motion.div>
@@ -233,7 +229,7 @@ export default function Home() {
                   <img
                     src={`${BASE_URL}/farhan-profile.jpg`}
                     alt="Farhan Alam"
-                    className="w-full h-full object-cover object-top"
+                    className="w-full h-full object-cover object-[50%_18%] p-2 sm:p-3"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-background/30 via-transparent to-transparent" />
                 </div>
@@ -273,7 +269,7 @@ export default function Home() {
                 <img
                   src={`${BASE_URL}/farhan-profile.jpg`}
                   alt="Farhan"
-                  className="w-full aspect-square object-cover rounded-xl"
+                  className="w-full aspect-square object-cover object-[50%_18%] rounded-xl border border-border/60 bg-muted/20"
                 />
               </div>
               <div className="grid grid-cols-1 gap-3 mt-4">
@@ -398,14 +394,20 @@ export default function Home() {
                   </div>
 
                   <div className="flex md:flex-col items-center gap-3">
-                    <a
-                      href={project.github}
-                      target="_blank"
-                      rel="noreferrer"
-                      className="inline-flex items-center gap-2 text-sm font-semibold px-5 py-2.5 rounded-full border border-border text-foreground hover:bg-primary hover:text-primary-foreground hover:border-primary transition-all duration-300 whitespace-nowrap"
-                    >
-                      <Github className="w-4 h-4" /> GitHub
-                    </a>
+                    {project.github ? (
+                      <a
+                        href={project.github}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="inline-flex items-center gap-2 text-sm font-semibold px-5 py-2.5 rounded-full border border-border text-foreground hover:bg-primary hover:text-primary-foreground hover:border-primary transition-all duration-300 whitespace-nowrap"
+                      >
+                        <Github className="w-4 h-4" /> GitHub
+                      </a>
+                    ) : (
+                      <span className="inline-flex items-center px-5 py-2.5 rounded-full border border-border bg-muted/40 text-xs font-semibold text-muted-foreground whitespace-nowrap">
+                        Private / Company
+                      </span>
+                    )}
                   </div>
                 </div>
               </motion.div>
